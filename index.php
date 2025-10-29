@@ -7,5 +7,6 @@
 </head>
 <body>
     <form action="patata.php" method="get"></form>
+    <p>patata</p>
 </body>
 </html>
