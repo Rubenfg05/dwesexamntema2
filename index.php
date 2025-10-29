@@ -6,6 +6,6 @@
     <title>examen dwes tema 2</title>
 </head>
 <body>
-    
+    <form action="patata.php" method="get"></form>
 </body>
 </html>
